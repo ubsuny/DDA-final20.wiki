@@ -7,7 +7,14 @@ Welcome to the DDA-final20 wiki!
    - This is really the only approximation
    - As shown below from  as approximating a sphere[2]
    - ![image-20201216132152262](images/firefox_tfyUFSzNms.png)
-   - N is the number of the points in the array, a_eq is the 
+   - N is the number of the points in the array, $$a_{eq}$$   is the effective radius of each point.
+- We only require the geometry of the target ($$\mathbf{r}_j$$ ) and the dipole polarizations $$\alpha_j$$ where j is the dipole
+
+# Other Methods
+
+- Numerically approximate the integrals for Maxwell's equations
+  - Hard to correct for O([$$(kd)^2$$]) corrections where d is the dipole spacing and k is $$\omega / c$$ [1]
+  - however methods are equivalent for low $$kd$$ 
 
 
 
