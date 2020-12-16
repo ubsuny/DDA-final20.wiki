@@ -6,7 +6,7 @@ Welcome to the DDA-final20 wiki!
  - Approximate target as a discrete array of polarizeable points [1]
    - This is really the only approximation
    - As shown below from  as approximating a sphere[2]
-   - ![image-20201216132152262](C:\Users\asipper\AppData\Roaming\Typora\typora-user-images\image-20201216132152262.png)
+   - ![image-20201216132152262](images/firefox_tfyUFSzNms.png)
    - N is the number of the points in the array, a_eq is the 
 
 
