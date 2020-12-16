@@ -6,6 +6,8 @@ Welcome to the DDA-final20 wiki!
  - Approximate target as a discrete array of polarizeable points [1]
    - This is really the only approximation
 
+***
+
 
 
 
