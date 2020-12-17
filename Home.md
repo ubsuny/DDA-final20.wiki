@@ -60,11 +60,11 @@ Use this algo from [1]  (taken kinda verbatim sorry)
   - w<sub>0</sub> = Cx<sub>0</sub> = 0
   - v<sub>0</sub> = Cp<sub>0</sub>
   - and then iterate over to get
-  - &alpha;<sub>i</sub> = (<g<sub>i</sub>|<g<sub>i</sub>>)/(<v<sub>i</sub>|<v<sub>i</sub>>)
+  - &alpha;<sub>i</sub> = (<g<sub>i</sub>|g<sub>i</sub>>)/(<v<sub>i</sub>|v<sub>i</sub>>)
   - x<sub>i+1</sub> = x<sub>i</sub> + &alpha;<sub>i</sub> p<sub>i</sub>
   - w<sub>i+1</sub> = w<sub>i</sub> + &alpha;<sub>i</sub> v<sub>i</sub>
   - g<sub>i+1</sub> = z - C<sup>+</sup> w<sub>i+1</sub>
-  - &beta;<sub>i</sub> = (<g<sub>i+1</sub>|<g<sub>i+1</sub>>)/(<g<sub>i</sub>|<g<sub>i</sub>>)
+  - &beta;<sub>i</sub> = (<g<sub>i+1</sub>|g<sub>i+1</sub>>)/(<g<sub>i</sub>|g<sub>i</sub>>)
   - p<sub>i+1</sub> = g<sub>i+1</sub> + &beta;<sub>i</sub> p<sub>i</sub>
   - v<sub>i+1</sub> =C g<sub>i+1</sub> + &beta;<sub>i</sub> v<sub>i</sub>
 
