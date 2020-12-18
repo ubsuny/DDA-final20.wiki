@@ -69,8 +69,7 @@ Use this algo from [1]  (taken kinda verbatim sorry)
   - v<sub>i+1</sub> =C g<sub>i+1</sub> + &beta;<sub>i</sub> v<sub>i</sub>
 
 # Stuff for scattering
-C<sub>scattering</sub> = 4&pi;k/|**E**| <sub>0</sub>&Sigma;<sub>j=1</sub><sup>N</sup>[Im(**E**<sub>inc,j</sub><sup>+</sup> * **P**<sub>j</sub>)
-- Im(**P**<sub>j</sub> * (&alpha;<sup>-1</sup>)<sup>+</sup>**P**<sub>j</sub><sup>+</sup>) - 2/3 k<sup>3</sup> |**P**<sub>j</sub>|<sup>2</sup>]
+C<sub>scattering</sub> = 4&pi;k/|**E**| <sub>0</sub>&Sigma;<sub>j=1</sub><sup>N</sup>[Im(**E**<sub>inc,j</sub><sup>+</sup> * **P**<sub>j</sub>) - Im(**P**<sub>j</sub> * (&alpha;<sup>-1</sup>)<sup>+</sup>**P**<sub>j</sub><sup>+</sup>) - 2/3 k<sup>3</sup> |**P**<sub>j</sub>|<sup>2</sup>]
 # What could have been better
 
 - better understanding of numerical methods to implement the gradient method
