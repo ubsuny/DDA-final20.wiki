@@ -3,12 +3,12 @@ Welcome to the DDA-final20 wiki!
 # What is the Discrete-Dipole approximation? 
 
  - Technique for solving scattering problems of arbitrary geometry
- - Approximate target as a discrete array of polarizeable points [1]
+ - Approximate target as a discrete array of polarizable points [1]
    - This is really the only approximation
    - As shown below from  as approximating a sphere[2]
    - ![image-20201216132152262](images/firefox_tfyUFSzNms.png)
    - N is the number of the points in the array, a<sub>eq</sub>  is the effective radius of each point.
-- We only require the geometry of the target (**r**<sub>j</sub> ) and the dipole polarizations alpha<sub>j</sub> where j is the dipole
+- We only require the geometry of the target (**r**<sub>j</sub> ) and the dipole polarizations &alpha;<sub>j</sub> where j is the dipole
 
 # Other Methods
 
@@ -29,13 +29,13 @@ Use this algo from [1]  (taken kinda verbatim sorry)
 - only define array in volume V of target
 - maximize goodness of fit wrt to d and (x0,y0,z0)
 - rescale array so d = (V/N)<sup>1/3</sup> 
-- Assign polarizability alpha<sub>j</sub>
+- Assign polarizability &alpha;<sub>j</sub>
 
 # Dipole Polarization 
 
 - For simplicity  we will use the Clausius-Mossotti polarizabilities (it was good enough for Purcell it's good enough for a school project) [1]: 
   - 3d<sup>2</sup> /(4 pi) (3(&epsilon; )<sub>j</sub> - 1)/(&epsilon;<sub>j</sub> + 2)
-- Now we know that the polarization of each dipole is **P**<sub>j</sub> = alpha<sub>j</sub> **E**<sub>j</sub>
+- Now we know that the polarization of each dipole is **P**<sub>j</sub> = &alpha;<sub>j</sub> **E**<sub>j</sub>
   - Where **E**<sub>j</sub> is the electric field at position **r**<sub>j</sub> 
 - Now for the more scattering related parts take the incidence wave energy to be 
   - **E**<sub>inc,j</sub> = **E**<sub>0</sub> exp(i**k** * - i&omega;t)
@@ -75,6 +75,7 @@ C<sub>scattering</sub> = 4&pi;k/|**E**| <sub>0</sub>&Sigma;<sub>j=1</sub><sup>N<
 - better understanding of numerical methods to implement the gradient method
 - write in c++ if I want to use it for scattering equations
 - start early
+  - :(
 
 
 # References
